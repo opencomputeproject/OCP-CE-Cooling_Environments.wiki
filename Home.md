@@ -20,7 +20,7 @@ This project is designed to address the increasing demand for data center coolin
 * [OCP website](http://www.opencompute.org/projects/cooling-environments/)
 
 ## Sub-Projects
-* [Advanced Cooling Facilities](https://www.opencompute.org/wiki/Cooling_Environments/ACF_Advanced_Cooling_Facilities)
+* [Advanced Cooling Facilities](https://github.com/opencomputeproject/OCP-CE-ACF-Advanced_Cooling_Facilities/wiki)
 * [Cold Plate Wiki](https://github.com/opencomputeproject/OCP-CE-CP-Cold_Plate/wiki)
 * [Door Heat Exchange Wiki](https://www.opencompute.org/wiki/Cooling_Environments/Door_Heat_Exchanger)
 * [Heat Reuse Wiki](https://www.opencompute.org/wiki/Cooling_Environments/Heat_Reuse)
