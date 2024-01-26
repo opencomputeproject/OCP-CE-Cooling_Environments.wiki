@@ -1,0 +1,53 @@
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/ba59c117d34a29542da9c10fffb9b411f1c73c4a.png" width="125" alt="Cooling Environments project logo" />
+
+==WELCOME==
+:Welcome to the OCP Cooling Environments Project.
+
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
+This project is designed to address the increasing demand for data center cooling innovations, the scope of the Cooling Environments charter is to consolidate five existing Advanced Cooling Solutions (ACS) and Advanced Cooling Facilities (ACF) sub projects — ACS Immersion, ACS Cold Plate, ACS Door Heat Exchanger and Advanced Cooling Facilities and Heat Re-use. The motivation for the formation of this project stems from the increased need for synergies between data center facilities (DCF), ACS and ACF activities within OCP. 
+
+==Documents==
+•	Overcoming Issues to Liquid Cooled ITE (Index of OCP LC ITE workstreams) https://docs.google.com/spreadsheets/d/1LVkAS5iSNsilS1sQ-Mj9Q0mi4Wt6Xsg5HWlzKCqIGjU/edit#gid=804171123
+
+==Project Leadership==
+
+===Incubation Committee Representative===
+
+:- [mailto:steve.mills@ocproject.net Steve Mills] (Meta)
+
+===Project Leads===
+
+:- [mailto:sean.sivapalan@ocproject.net Sean Sivapalan] (Nvidia), [mailto:john.fernandes@ocproject.net John Fernandes] (Meta), [mailto:Cosimo.pecchioli@ocproject.net Cosimo Pecchioli] (BP/Castrol)
+
+==Get Involved==
+:-  [Mailing List]
+:- [http://www.opencompute.org/projects/cooling-environments/ OCP website]
+
+==Sub-Projects==
+:- [https://www.opencompute.org/wiki/Cooling_Environments/Cold_Plate Cold Plate Wiki]
+:- [https://www.opencompute.org/wiki/Cooling_Environments/Immersion Immersion Cooling Wiki]
+:- [https://www.opencompute.org/wiki/Cooling_Environments/Door_Heat_Exchanger Door Heat Exchange Wiki]
+:- [https://www.opencompute.org/wiki/Cooling_Environments/Heat_Reuse Heat Reuse Wiki]
+:- [https://www.opencompute.org/wiki/Cooling_Environments/ACF_Advanced_Cooling_Facilities Advanced Cooling Facilities]
+
+==Specifications and Design files==
+TBD
+
+==Regular Project Calls==
+TBD
+
+:- [https://www.opencompute.org/projects/cooling-environments Call Calendar]
+
+===Recordings from Past Calls===
+
+:- [https://www.youtube.com/watch?v=5TrUjFjnRZM August 17, 2023]
+:- [https://www.youtube.com/watch?v=oZ_4pPch4VQ May 18, 2023]
+:- [https://www.youtube.com/watch?v=nWLkRnU9EUc March 21, 2023]
+:- [https://www.youtube.com/watch?v=rucGwGg_ADo November, 17th, 2022]
+:- [https://www.youtube.com/watch?v=4XDnkxdolCg November, 1st, 2022]
+:- [https://www.youtube.com/watch?v=9MXpN7lBfUU October 6th, 2022]
+:- [https://www.youtube.com/watch?v=LDTJ3Qouk00 September 27th, 2022]
+:- [https://www.youtube.com/watch?v=3wjh6z08dik September 13th, 2022]
+:- [https://www.youtube.com/watch?v=bgRK62Cr46Q August 18th, 2022]
+:- [https://www.youtube.com/watch?v=nsdVVD9s5R4 August 4th, 2022]
